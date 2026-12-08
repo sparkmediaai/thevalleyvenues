@@ -43,6 +43,8 @@ def tokens():
 def band():
     """The opening band names a token rather than a literal."""
     t = tokens()
+    if not os.path.exists(OPENING):
+        return None          # the opening band was removed on 8 December 2026
     src = open(OPENING, encoding="utf-8").read()
     m = re.search(r"\.opening\{[^}]*background:var\(--([a-z0-9-]+)\)", src, re.S)
     return t.get(m.group(1)) if m else None
@@ -64,7 +66,8 @@ def ratio(a, b):
 
 def main():
     t = tokens()
-    t["band"] = band() or "#000000"
+    b = band()
+    t["band"] = b or "#000000"
     t["white"] = "#FFFFFF"
     FLOOR = {"body": 4.5, "large": 3.0, "ui": 3.0, "deco": None}
     PAIRS = [
@@ -83,8 +86,10 @@ def main():
         ("an outline button",            "accent", "ground",   "body"),
         ("an outline button on cream",   "accent", "ground-2", "body"),
         ("a solid button's label",       "ground", "accent",   "body"),
+    ] + ([
         ("the opening band",             "ink",    "band",     "body"),
         ("the band's own eyebrow",       "ink",    "band",     "body"),
+    ] if b else []) + [
         # Rules and marks. Soft on purpose, and none of them carries meaning
         # that the type beside it does not already carry.
         ("a hairline rule",              "line",      "ground", "deco"),

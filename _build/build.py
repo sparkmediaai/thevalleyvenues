@@ -78,8 +78,10 @@ SITE = "The Valley Venues"
 # The site sits at a domain root now, which is why URL_ROOT is "/". It spent its
 # first weeks as a folder inside the agency site at "/", and when
 # thevalleyvenues.com is pointed here the only change is BASE.
-# The opening band, above the hero on every page until it takes itself down.
-OPENING = '\n<aside class="opening" id="opening" data-until="2026-09-13T20:00:00Z"\n       data-through="2026-09-13T23:00:00Z">\n  <div class="opening-inner">\n    <div class="opening-what">\n      <span class="eyebrow">Grand opening</span>\n      <p><b>Magnolia House</b> opens Sunday 13 September, 4&ndash;7pm EDT</p>\n      <p class="opening-with">Free food and drink &middot; Live music &middot; Estate tours</p>\n    </div>\n    <p class="opening-count" aria-hidden="true"></p>\n  </div>\n</aside>\n'
+# The opening band (the "Grand opening, 13 September" announcement) sat above
+# the hero on every page. It was removed on 8 December 2026, so the banner slot
+# is now just the blank line between the site header and the hero.
+OPENING = '\n'
 
 URL_ROOT = "/"
 BASE = "https://thevalleyvenues.com/"
@@ -247,7 +249,6 @@ def shell(page, path="index.html"):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Libre+Franklin:wght@400;500;600&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500&display=swap">
 <link rel="stylesheet" href="%(root)sassets/site.css">
 <link rel="stylesheet" href="%(root)sassets/motion.css">
-<link rel="stylesheet" href="%(root)sassets/opening.css">
 <link rel="stylesheet" href="%(root)sassets/forms.css">
 %(head)s<link rel="stylesheet" href="%(root)sassets/spa.css">
 <link rel="stylesheet" href="%(root)sassets/olive.css">
@@ -304,7 +305,6 @@ def shell(page, path="index.html"):
 <script src="%(root)sassets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="%(root)sassets/motion-og.js" defer></script>
 <script src="%(root)sassets/reveal.js" defer></script>
-<script src="%(root)sassets/opening.js" defer></script>
 <script src="%(root)sassets/forms.js" defer></script>
 </body>
 </html>
