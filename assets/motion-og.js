@@ -30,7 +30,7 @@
   var fine = matchMedia("(hover:hover) and (pointer:fine)").matches;
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var SKIP = ".reveal,.rise-words,.wipe,.par,.cluster,.claim-img,.gx,.gv,.park-stage,.walk-map,.ghl-form,.site-head,.site-foot,.hero-stage,.opening";
+  var SKIP = ".reveal,.rise-words,.wipe,.par,.cluster,.claim-img,.gx,.gv,.park-stage,.walk-map,.ghl-form,.site-head,.site-foot,.hero-stage";
 
   /* Scrolling is the browser's own, always: nothing here smooths, slows or
      takes over the wheel, the trackpad or a touch. */

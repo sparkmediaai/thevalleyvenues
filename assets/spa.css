@@ -39,8 +39,8 @@ section{border-bottom:0}
 /* eyebrows carry a sage bead */
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem}
 .eyebrow::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--sage);flex:none}
-.hero-body .eyebrow,.opening .eyebrow,.wstep .eyebrow{display:block}
-.hero-body .eyebrow::before,.opening .eyebrow::before,.wstep .eyebrow::before{display:none}
+.hero-body .eyebrow,.wstep .eyebrow{display:block}
+.hero-body .eyebrow::before,.wstep .eyebrow::before{display:none}
 
 /* -------------------------------------------------------------------- hero */
 @media (min-width:1100px){.hero-clock .hero-body{border-radius:var(--round);box-shadow:0 24px 60px rgba(52,55,47,.12)}}
@@ -171,7 +171,7 @@ section{border-bottom:0}
    on a phone. Nothing that carries words goes under 12px now. */
 @media (max-width:760px){
   .eyebrow,.btn,.site-foot h3,.wk-when,.place-dist,.onward a span,.gx-count,.field label,
-  .field-set legend,.form label,.opening .eyebrow{font-size:.78rem!important}
+  .field-set legend,.form label{font-size:.78rem!important}
   .gx-credit,.wd-hours-row figcaption,.kobi-photo figcaption,.hero-pause{font-size:.76rem}
   .wd-stamp{font-size:.72rem}
   .facts li span,.gx-chip span,.onward .up{font-size:.76rem!important}

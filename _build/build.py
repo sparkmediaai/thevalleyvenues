@@ -80,8 +80,9 @@ SITE = "The Valley Venues"
 # thevalleyvenues.com is pointed here the only change is BASE.
 # The opening band (the "Grand opening, 13 September" announcement) sat above
 # the hero on every page. It was removed on 8 December 2026, so the banner slot
-# is now just the blank line between the site header and the hero.
-OPENING = '\n'
+# is now empty; the single blank line between the site header and the hero
+# comes from the template.
+OPENING = ''
 
 URL_ROOT = "/"
 BASE = "https://thevalleyvenues.com/"
@@ -1930,7 +1931,7 @@ PAGES["gallery/index.html"] = dict(
 # --------------------------------------------------------------------- write
 # Every stylesheet and script link carries a short hash of the file it points
 # at. GitHub Pages serves assets with a ten-minute cache; without this a fix
-# to opening.css is invisible to anyone who looked at the site in the last ten
+# to site.css is invisible to anyone who looked at the site in the last ten
 # minutes, and during launch week that is everyone who matters. The hash only
 # changes when the file does, so unchanged assets stay cached.
 import hashlib
